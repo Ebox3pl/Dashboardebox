@@ -1,0 +1,13 @@
+{
+  "warehouse_id": 521,
+  "business_id": "6afba84033f04",
+  "period_days": 30,
+  "date_from": "2026-10-27T00:00:00Z",
+  "date_to": "2026-11-26T23:59:59Z",
+  "generated_at": "2026-11-26T17:44:30.535404+00:00",
+  "order_count": 1,
+  "units_sold": {
+    "1000022": 1
+  },
+  "business_name": "En curso spa"
+}

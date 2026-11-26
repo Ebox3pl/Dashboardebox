@@ -2,13 +2,13 @@
   "warehouse_id": 521,
   "business_id": "6ae0b05b289ba",
   "period_days": 30,
-  "date_from": "2026-10-20T00:00:00Z",
-  "date_to": "2026-11-19T23:59:59Z",
-  "generated_at": "2026-11-19T16:33:20.187722+00:00",
-  "order_count": 3,
+  "date_from": "2026-10-27T00:00:00Z",
+  "date_to": "2026-11-26T23:59:59Z",
+  "generated_at": "2026-11-26T17:43:52.189850+00:00",
+  "order_count": 4,
   "units_sold": {
     "MLC4507112484": 2,
-    "MLC4622189894": 1
+    "MLC4622189894": 3
   },
   "business_name": "Martinez  Vallenar,"
 }

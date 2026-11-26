@@ -2,9 +2,9 @@
   "warehouse_id": 521,
   "business_id": "6aa01e3523e48",
   "period_days": 30,
-  "date_from": "2026-10-20T00:00:00Z",
-  "date_to": "2026-11-19T23:59:59Z",
-  "generated_at": "2026-11-19T16:33:02.169226+00:00",
+  "date_from": "2026-10-27T00:00:00Z",
+  "date_to": "2026-11-26T23:59:59Z",
+  "generated_at": "2026-11-26T17:43:33.086987+00:00",
   "order_count": 1,
   "units_sold": {
     "53750188999021": 1
