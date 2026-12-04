@@ -2,13 +2,14 @@
   "warehouse_id": 521,
   "business_id": "6a567a651f92b",
   "period_days": 30,
-  "date_from": "2026-10-27T00:00:00Z",
-  "date_to": "2026-11-26T23:59:59Z",
-  "generated_at": "2026-11-26T17:42:35.554580+00:00",
-  "order_count": 3,
+  "date_from": "2026-11-04T00:00:00Z",
+  "date_to": "2026-12-04T23:59:59Z",
+  "generated_at": "2026-12-04T06:47:50.142650+00:00",
+  "order_count": 2,
   "units_sold": {
-    "0610985599095": 3,
-    "100100101": 2
+    "100100101": 1,
+    "0610985599064": 3,
+    "0610985599088": 2
   },
   "business_name": "The Healthy Supplement SpA"
 }
