@@ -2,9 +2,9 @@
   "warehouse_id": 521,
   "business_id": "6ae3a75c08bad",
   "period_days": 30,
-  "date_from": "2026-11-10T00:00:00Z",
-  "date_to": "2026-12-10T23:59:59Z",
-  "generated_at": "2026-12-10T23:59:53.894722+00:00",
+  "date_from": "2026-11-17T00:00:00Z",
+  "date_to": "2026-12-17T23:59:59Z",
+  "generated_at": "2026-12-17T14:10:56.521713+00:00",
   "order_count": 3,
   "units_sold": {
     "KAF065-1BS": 3
